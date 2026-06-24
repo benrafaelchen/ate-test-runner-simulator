@@ -1,0 +1,78 @@
+{
+  "unit_under_test": "Demo-Card-Rev-A",
+  "operator": "simulator",
+  "tests": [
+    {
+      "test_id": "VOLT-001",
+      "name": "3.3V Rail Voltage",
+      "category": "voltage",
+      "expected_min": 3.2,
+      "expected_max": 3.4,
+      "measured_value": 3.31,
+      "unit": "V"
+    },
+    {
+      "test_id": "VOLT-002",
+      "name": "5.0V Rail Voltage",
+      "category": "voltage",
+      "expected_min": 4.85,
+      "expected_max": 5.15,
+      "measured_value": 5.22,
+      "unit": "V"
+    },
+    {
+      "test_id": "CURR-001",
+      "name": "Idle Supply Current",
+      "category": "current",
+      "expected_min": 0.05,
+      "expected_max": 0.25,
+      "measured_value": 0.18,
+      "unit": "A"
+    },
+    {
+      "test_id": "TEMP-001",
+      "name": "Board Temperature",
+      "category": "temperature",
+      "expected_min": 20.0,
+      "expected_max": 55.0,
+      "measured_value": 42.3,
+      "unit": "C"
+    },
+    {
+      "test_id": "CONN-001",
+      "name": "JTAG Connectivity",
+      "category": "connectivity",
+      "expected_min": 1.0,
+      "expected_max": 1.0,
+      "measured_value": 1.0,
+      "unit": "bool"
+    },
+    {
+      "test_id": "COMM-001",
+      "name": "Ethernet Ping Latency",
+      "category": "communication",
+      "expected_min": 0.0,
+      "expected_max": 5.0,
+      "measured_value": 2.4,
+      "unit": "ms"
+    },
+    {
+      "test_id": "CAL-001",
+      "name": "ADC Calibration Offset",
+      "category": "calibration",
+      "expected_min": -0.05,
+      "expected_max": 0.05,
+      "measured_value": 0.012,
+      "unit": "V"
+    },
+    {
+      "test_id": "CAL-002",
+      "name": "DAC Calibration Gain",
+      "category": "calibration",
+      "expected_min": 0.98,
+      "expected_max": 1.02,
+      "measured_value": 1.04,
+      "unit": "ratio"
+    }
+  ]
+}

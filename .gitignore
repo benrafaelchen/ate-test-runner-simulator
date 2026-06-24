@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Generated reports
+reports/*.csv
+!reports/.gitkeep
